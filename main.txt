@@ -1,0 +1,6 @@
+master_top_line
+line1
+line2_updated
+line3_merged_conflict_resolved
+line5_added
+branch_added
